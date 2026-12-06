@@ -25,13 +25,13 @@ Grande parte da minha atuação profissional acontece em repositórios corporati
 `C#` · `.NET` · `ASP.NET Core` · `Entity Framework Core` · `REST APIs` · `JWT Auth` · `SQL Server`
 
 **Frontend**  
-`Blazor` · 
+`Blazor`
 
 **Ferramentas**  
 `Git` · `Visual Studio` · `Postman`
 
 **Em estudo**  
-Docker · CI/CD · CQRS · Inglês
+Docker · CI/CD · CQRS
 
 ---
 
@@ -40,9 +40,9 @@ Docker · CI/CD · CQRS · Inglês
 | Projeto | Descrição | Stack |
 |---|---|---|
 | [JWTLogin](https://github.com/SousaMatheus/JWTLogin) | Estudo de cadastro e autenticação JWT, em desenvolvimento | C# · ASP.NET Core |
-| [RESTful-API-ASP.NET-Core](https://github.com/SousaMatheus/RESTful-API-ASP.NET-Core) | API de fornecedores com ASP.NET Core, EF Core e SQL Server | C# · ASP.NET Core |
-| [AppMVC](https://github.com/SousaMatheus/AppMVC) | Cadastro de fornecedores e produtos com ASP.NET Core MVC e Identity | C# · ASP.NET Core MVC |
 | [PaymentContext](https://github.com/SousaMatheus/PaymentContext) | Estudo de domínio de assinaturas e pagamentos, com testes de unidade | C# · Flunt · MSTest |
+| [SM.MAF.Demo](https://github.com/SousaMatheus/SM.MAF.Demo) | Estudo de embeddings e busca semântica, com vetores gerados via Ollama e armazenados no PostgreSQL com pgvector | C# · .NET 10 · Semantic Kernel · PostgreSQL · Docker Compose |
+| [clone-tabnews.com.br](https://github.com/SousaMatheus/clone-tabnews.com.br) · [clone-tabnews-ia](https://github.com/SousaMatheus/clone-tabnews-ia) | Clone do TabNews (curso.dev) com endpoints de status e migrations, PostgreSQL via Docker Compose e testes de integração com Jest no CI. A nova versão, feita com agentes de IA, está em estágio inicial | JavaScript · Next.js · PostgreSQL · Jest |
 
 ---
 
